@@ -20,8 +20,7 @@ const taskSchema = new mongoose.Schema(
     // ── Core Fields ──────────────────────────────────────────────────
     title: {
       type: String,
-      required: [true, "Task title is required"], // Custom error message shown to client
-      trim: true, // Strip leading/trailing whitespace before saving
+      required: [true, "Task title is required"], 
       maxlength: [100, "Title cannot exceed 100 characters"],
     },
 
@@ -54,7 +53,6 @@ const taskSchema = new mongoose.Schema(
     },
   },
   {
-    // Automatically manages createdAt and updatedAt timestamps
     timestamps: true,
   }
 );
